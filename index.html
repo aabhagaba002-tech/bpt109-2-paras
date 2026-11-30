@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BPT-109 Assignment-2 | Paras Thareja</title>
+<style>
+:root{--bg:#f3f6fb;--card:#fff;--ink:#14223a;--mute:#566580;--line:#d5deec;--navy:#0f2a4a;--teal:#0b8a84;--amber:#e8a317;--soft:#e6f3f2}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1626;--card:#15233a;--ink:#e6edf8;--mute:#9fb0cc;--line:#2a3d5c;--navy:#07101e;--teal:#3cc7bf;--amber:#f2b134;--soft:#123a42}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--navy);color:#eaf2ff;padding:48px 20px 36px;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px}
+.wrap{max-width:900px;margin:auto}
+header h1{margin:0 0 6px;font:700 clamp(28px,6vw,44px)/1.15 Georgia,serif}
+header p{margin:4px 0;color:#b9cbe6}
+.who{display:inline-block;margin-top:14px;padding:8px 14px;border:1.5px solid var(--amber);border-radius:6px;color:#fff;font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap}
+nav .wrap{display:flex;gap:4px;padding:6px 12px}
+nav a{padding:6px 12px;border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+nav a:hover,nav a.on{background:var(--teal);color:#fff}
+main{padding:20px 16px 60px}
+section{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:8px;padding:20px;margin:22px auto;max-width:900px;scroll-margin-top:56px}
+section h2{margin:0 0 4px;font:700 22px/1.3 Georgia,serif}
+.lvl{display:inline-block;font-size:13px;color:var(--mute);margin-bottom:8px}
+.q{background:var(--soft);padding:10px 14px;border-radius:6px;font-size:15px;margin:8px 0 14px}
+h3{font-size:16px;margin:18px 0 6px}
+button,.btn{font:inherit;font-size:14px;font-weight:600;padding:7px 14px;border-radius:6px;border:1.5px solid var(--teal);background:transparent;color:var(--ink);cursor:pointer}
+button:hover{background:var(--soft)}
+button.on{background:var(--teal);color:#fff}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.box{border:1px solid var(--line);border-radius:6px;padding:12px}
+.box.pick{cursor:pointer;text-align:left;background:transparent}
+.box b{display:block}
+.box small{color:var(--mute)}
+.detail{min-height:70px;margin-top:10px;padding:12px;border-radius:6px;background:var(--soft)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.regs{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:12px 0}
+.reg{border:2px solid var(--line);border-radius:6px;padding:8px;text-align:center;font-family:"Courier New",monospace;transition:.2s}
+.reg span{display:block;font-size:12px;color:var(--mute);font-family:system-ui}
+.reg.hl{border-color:var(--amber);background:var(--soft)}
+.phase{display:inline-block;padding:2px 10px;border-radius:99px;color:#fff;font-size:13px;font-weight:700}
+.bar{height:22px;border-radius:4px;background:var(--teal);color:#fff;font-size:12px;padding:0 8px;line-height:22px;white-space:nowrap;min-width:fit-content;transition:width .25s}
+.bar.a{background:var(--amber);color:#14223a}
+label{display:block;font-size:14px;margin:8px 0 2px}
+input[type=range]{width:100%;accent-color:var(--teal)}
+.win{font-weight:700;color:var(--teal)}
+ul{padding-left:20px;margin:6px 0}
+footer{background:var(--navy);color:#b9cbe6;text-align:center;padding:24px 16px}
+footer b{color:#fff}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>BPT-109 Assignment-2</h1>
+<p>Unit 3: Processor and Memory &nbsp;|&nbsp; Unit 4: Storage Devices</p>
+<p>Submission date: 23-Nov 2026</p>
+<div class="who">Submitted by: Paras Thareja &nbsp;|&nbsp; Roll No: 1826067</div>
+</div></header>
+<nav><div class="wrap" id="nav"></div></nav>
+<main>
+
+<section id="q1"><h2>Question 1: CPU components and main memory</h2><span class="lvl">Remembering (Knowledge)</span>
+<div class="q">List the three main functional components of the CPU and identify four types of main memory, stating one key characteristic of each.</div>
+<h3>Three functional components of the CPU (tap one)</h3>
+<div class="grid" id="cpuC"></div>
+<h3>Four types of memory (tap one)</h3>
+<div class="row" id="memT"></div>
+<div class="detail" id="d1">Pick a component or memory type above.</div>
+</section>
+
+<section id="q2"><h2>Question 2: Fetch-decode-execute cycle</h2><span class="lvl">Understanding (Comprehension)</span>
+<div class="q">Explain the instruction cycle, detailing how the control unit, ALU and CPU registers (PC, IR, MAR, MDR, accumulator) interact with main memory.</div>
+<p>Step through one instruction. <b>Example:</b> memory address 100 holds <code>ADD 200</code>, address 200 holds the value 5, and the accumulator starts at 3.</p>
+<div><span class="phase" id="ph">Ready</span></div>
+<div class="regs" id="regs"></div>
+<div class="detail" id="d2"></div>
+<div class="row"><button id="bk">Back</button><button id="nx" class="on">Next step</button><button id="rs">Reset</button></div>
+<p><b>Summary:</b> <b>Fetch</b>: the PC gives the next address, copied to the MAR; the control unit issues a memory read, the instruction arrives in the MDR and moves to the IR; the PC increments. <b>Decode</b>: the control unit interprets the opcode in the IR. <b>Execute</b>: operand data is brought from memory through MAR and MDR, the ALU performs the operation and the result is stored in the accumulator (or written back to memory). The cycle then repeats.</p>
+</section>
+
+<section id="q3"><h2>Question 3: Magnetic storage in a university computer centre</h2><span class="lvl">Applying (Application)</span>
+<div class="q">Demonstrate how magnetic disks (HDDs) and magnetic tape can store live student records and take periodic backups of the same data.</div>
+<div class="row"><button class="on" data-k="hdd">Live records on HDD</button><button data-k="tape">Backups on tape</button></div>
+<div class="detail" id="d3"></div>
+<h3>Try it: how much storage do we need?</h3>
+<label>Students on record: <b id="v3a">8000</b></label><input type="range" id="s3a" min="500" max="30000" step="500" value="8000">
+<label>Data per student (documents, photo, results): <b id="v3b">20</b> MB</label><input type="range" id="s3b" min="5" max="100" step="5" value="20">
+<p id="o3"></p>
+</section>
+
+<section id="q4"><h2>Question 4: Sequential vs direct access</h2><span class="lvl">Analyzing (Analysis)</span>
+<div class="q">Distinguish sequential access devices (magnetic tape) and direct access devices (magnetic disk, optical disk) by retrieval method, access time, applications and cost per unit of storage.</div>
+<div class="tw"><table>
+<tr><th>Basis</th><th>Sequential (magnetic tape)</th><th>Direct (magnetic / optical disk)</th></tr>
+<tr><td>Retrieval method</td><td>Records read in order from the start; must pass all earlier data</td><td>Head jumps straight to the track and sector needed</td></tr>
+<tr><td>Access time</td><td>Slow; grows with the record&rsquo;s position (seconds to minutes)</td><td>Fast and nearly the same for any record (milliseconds)</td></tr>
+<tr><td>Typical applications</td><td>Backups, archives, payroll and batch processing</td><td>Operating systems, databases, live records, software and media distribution</td></tr>
+<tr><td>Cost per unit of storage</td><td>Lowest, especially for large archives</td><td>Higher than tape (HDD moderate, optical low per disc but small capacity)</td></tr>
+</table></div>
+<h3>Try it: find record number N</h3>
+<label>Record position: <b id="v4">5000</b> of 10000</label><input type="range" id="s4" min="1" max="10000" value="5000">
+<div class="bar a" id="b4a"></div><br><div class="bar" id="b4b"></div>
+<p><small>Illustrative model: tape reads 1 record per ms from the start; disk seeks in about 10 ms regardless of position.</small></p>
+</section>
+
+<section id="q5"><h2>Question 5: Volatile vs non-volatile main memory</h2><span class="lvl">Analyzing (Analysis)</span>
+<div class="q">Compare RAM (SRAM, DRAM) with ROM (PROM, EPROM, EEPROM) in terms of volatility, speed, cost, read/write capability and roles during boot-up and program execution.</div>
+<div class="row"><button class="on" data-f="all">All</button><button data-f="ram">RAM only</button><button data-f="rom">ROM only</button></div>
+<div class="tw"><table id="t5"></table></div>
+<p><b>Boot-up:</b> on power-on the RAM is empty, so the CPU starts from ROM, which runs self-tests and the bootloader and then loads the operating system into RAM. <b>Execution:</b> programs and data are held in RAM (DRAM as main memory, SRAM as cache) because it is fast and writable; ROM stays read-mostly and keeps firmware.</p>
+</section>
+
+<section id="q6"><h2>Question 6: Best medium for long-term archives</h2><span class="lvl">Evaluating (Evaluation)</span>
+<div class="q">Assess whether a magnetic tape library, a hard-disk mass storage array (RAID/NAS) or optical discs is the most suitable medium for long-term archiving of institutional records.</div>
+<p>Set how much each factor matters to you (1 to 5). Scores for each medium are 1 (poor) to 5 (best).</p>
+<div id="w6"></div>
+<div class="tw"><table id="t6"></table></div>
+<p id="o6"></p>
+<p><b>Justification:</b> tape offers very high capacity at the lowest cost per GB, 15-30 years shelf life and low power use when stored offline; its weakness is slow, sequential retrieval, which matters little for rarely read archives. Disk arrays retrieve fastest but cost more and need power, and drives fail. Optical discs are cheap per disc and durable but hold too little for institutional volumes. <b>Verdict:</b> a tape library for the archive, with a disk array for records accessed often.</p>
+</section>
+
+<section id="q7"><h2>Question 7: Is clock speed the best way to improve performance?</h2><span class="lvl">Evaluating (Evaluation)</span>
+<div class="q">Critique: &ldquo;increasing the CPU clock speed alone is the best way to improve computer performance&rdquo;, considering cache size, word length, number of cores and main memory capacity.</div>
+<div class="grid">
+<div><label>Clock speed: <b id="v7a">3.0</b> GHz</label><input type="range" id="s7a" min="1" max="5" step=".5" value="3"></div>
+<div><label>Cores: <b id="v7b">4</b></label><input type="range" id="s7b" min="1" max="16" value="4"></div>
+<div><label>Cache: <b id="v7c">8</b> MB</label><input type="range" id="s7c" min="1" max="64" value="8"></div>
+<div><label>RAM: <b id="v7d">8</b> GB</label><input type="range" id="s7d" min="2" max="64" value="8"></div>
+</div>
+<div class="row"><button id="wl" class="on">Word length: 64-bit</button><button id="ck">Boost clock only to 5 GHz</button></div>
+<div class="bar" id="b7"></div><p id="o7"></p>
+<p><small>Simple teaching model, not a benchmark: performance rises with clock, cores, word length, cache and RAM, but is limited by the weakest part.</small></p>
+<p><b>Critique:</b> the statement is <b>false as stated</b>.</p>
+<ul>
+<li><b>Cache:</b> a fast CPU waits idle if data must come from slow RAM; a larger cache raises the hit rate.</li>
+<li><b>Word length:</b> 64-bit words process more data per cycle and address more than 4 GB of memory.</li>
+<li><b>Cores:</b> multiple cores run tasks in parallel at lower clock and heat.</li>
+<li><b>RAM capacity:</b> too little RAM forces swapping to disk, slowing everything.</li>
+<li><b>Limits of clock:</b> higher clock raises power and heat, and memory speed does not keep up.</li>
+</ul>
+<p>Best performance comes from a balanced system, not one number.</p>
+</section>
+
+<section id="q8"><h2>Question 8: Design a lab for 60 students</h2><span class="lvl">Creating (Synthesis)</span>
+<div class="q">Design a balanced processor, memory and storage configuration for a college computer lab serving 60 students, justifying how the choices work together within a limited budget.</div>
+<div class="row"><button data-t="0">Basic</button><button class="on" data-t="1">Balanced (recommended)</button><button data-t="2">Premium</button></div>
+<div class="tw"><table id="t8"></table></div>
+<p id="o8"></p>
+<h3>Why these choices work together</h3>
+<ul>
+<li>A mid-range multi-core CPU with 12-20 MB cache is enough for programming, office and basic simulation work; a costlier CPU would be wasted if RAM or storage lags behind.</li>
+<li>16 GB RAM prevents swapping, so the CPU is not left waiting on the disk.</li>
+<li>A 512 GB SSD gives fast boot and loading at low cost, while student files live on the server.</li>
+<li>A central NAS with RAID 5 stores all student data safely, and weekly full plus daily incremental backups go to an external HDD or tape and an off-site copy.</li>
+<li>Saving on CPU tier and spending on RAM, SSD and backup removes bottlenecks, which gives more usable performance per rupee.</li>
+</ul>
+<p><small>Costs are indicative estimates only and vary by market.</small></p>
+</section>
+</main>
+<footer><b>Submitted by: Paras Thareja</b><br>Roll No: 1826067<br>BPT-109 Assignment-2</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const Q=['Q1','Q2','Q3','Q4','Q5','Q6','Q7','Q8'];
+$('nav').innerHTML=Q.map((q,i)=>`<a href="#q${i+1}">${q}</a>`).join('');
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+addEventListener('scroll',()=>{let c=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)c=i});links.forEach((l,i)=>l.classList.toggle('on',i==c))});
+const grp=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');fn(b)});
+
+/* Q1 */
+const cpu={'Control Unit (CU)':'Directs and coordinates all CPU activity: fetches and decodes instructions and sends control signals to the ALU, memory and I/O.','Arithmetic Logic Unit (ALU)':'Performs arithmetic (add, subtract) and logic (AND, OR, compare) operations on data.','Registers':'Very small, very fast storage inside the CPU holding the data, instruction or address being used now.'};
+const mem={'RAM':'Main working memory. Key characteristic: volatile, read/write; contents are lost when power is off.','ROM':'Holds start-up firmware (BIOS). Key characteristic: non-volatile and mostly read-only.','Cache memory':'Small, very fast memory between CPU and RAM. Key characteristic: stores frequently used data to cut waiting time.','Registers':'Fastest memory, inside the CPU. Key characteristic: tiny capacity (bytes), holds the current operands and addresses.'};
+$('cpuC').innerHTML=Object.keys(cpu).map(k=>`<button class="box pick" data-k="${k}"><b>${k}</b><small>Tap to read</small></button>`).join('');
+$('memT').innerHTML=Object.keys(mem).map(k=>`<button data-m="${k}">${k}</button>`).join('');
+document.querySelectorAll('#cpuC button').forEach(b=>b.onclick=()=>$('d1').innerHTML=`<b>${b.dataset.k}:</b> ${cpu[b.dataset.k]}`);
+grp('#memT button',b=>$('d1').innerHTML=`<b>${b.dataset.m}:</b> ${mem[b.dataset.m]}`);
+
+/* Q2 */
+const S=[
+['Ready','Program loaded. PC holds 100, the address of the first instruction.',{PC:100,MAR:'-',MDR:'-',IR:'-',ACC:3},'','#566580'],
+['Fetch','MAR gets the address from the PC (MAR = 100).',{PC:100,MAR:100,MDR:'-',IR:'-',ACC:3},'MAR','#0b8a84'],
+['Fetch','Control unit sends a READ signal; memory returns the contents of address 100 into the MDR.',{PC:100,MAR:100,MDR:'ADD 200',IR:'-',ACC:3},'MDR','#0b8a84'],
+['Fetch','The instruction moves from the MDR to the Instruction Register.',{PC:100,MAR:100,MDR:'ADD 200',IR:'ADD 200',ACC:3},'IR','#0b8a84'],
+['Fetch','PC is incremented to point to the next instruction.',{PC:101,MAR:100,MDR:'ADD 200',IR:'ADD 200',ACC:3},'PC','#0b8a84'],
+['Decode','Control unit decodes IR: opcode ADD, operand address 200.',{PC:101,MAR:100,MDR:'ADD 200',IR:'ADD 200',ACC:3},'IR','#c27c00'],
+['Execute','Operand address 200 is placed in the MAR.',{PC:101,MAR:200,MDR:'ADD 200',IR:'ADD 200',ACC:3},'MAR','#b3261e'],
+['Execute','Memory READ: the value 5 at address 200 comes into the MDR.',{PC:101,MAR:200,MDR:5,IR:'ADD 200',ACC:3},'MDR','#b3261e'],
+['Execute','ALU adds ACC and MDR: 3 + 5 = 8 and the result is stored in the accumulator.',{PC:101,MAR:200,MDR:5,IR:'ADD 200',ACC:8},'ACC','#b3261e']];
+let st=0;
+function r2(){const s=S[st];$('ph').textContent=s[0];$('ph').style.background=s[4];$('d2').textContent=`Step ${st} of ${S.length-1}: ${s[1]}`;
+$('regs').innerHTML=Object.entries(s[2]).map(([k,v])=>`<div class="reg ${s[3]==k?'hl':''}"><span>${k}</span>${v}</div>`).join('');
+$('bk').disabled=st==0;$('nx').disabled=st==S.length-1}
+$('nx').onclick=()=>{st++;r2()};$('bk').onclick=()=>{st--;r2()};$('rs').onclick=()=>{st=0;r2()};r2();
+
+/* Q3 */
+const t3={hdd:'<b>Live student records (magnetic disk):</b> the student database sits on hard disks in a RAID array attached to the server. Direct access lets staff look up any student by roll number in milliseconds, and records can be updated in place. RAID mirrors or stripes with parity, so one failed disk does not stop service.',tape:'<b>Periodic backups (magnetic tape):</b> a daily incremental and weekly full backup of the disk data is written sequentially to tape cartridges by a tape drive or library. Tapes are cheap, hold terabytes each and can be stored off-line in a fireproof cabinet or at another site. If the disks are lost, the data is restored from tape.'};
+$('d3').innerHTML=t3.hdd;grp('#q3 .row button',b=>$('d3').innerHTML=t3[b.dataset.k]);
+function c3(){const n=+$('s3a').value,m=+$('s3b').value;$('v3a').textContent=n;$('v3b').textContent=m;const gb=n*m/1024,cart=Math.ceil(gb*4/18000);
+$('o3').innerHTML=`Live data: about <b>${gb.toFixed(1)} GB</b>. Keeping 4 weekly full backups needs about <b>${(gb*4).toFixed(0)} GB</b>, which fits on <b>${cart}</b> LTO tape cartridge(s) of 18 TB.`}
+$('s3a').oninput=$('s3b').oninput=c3;c3();
+
+/* Q4 */
+function c4(){const n=+$('s4').value;$('v4').textContent=n;const tp=n,dk=10;const m=Math.max(tp,dk);
+$('b4a').style.width=Math.max(tp/100,28)+'%';$('b4a').textContent=`Tape: ${tp} ms`;$('b4b').style.width='28%';$('b4b').textContent=`Disk: ${dk} ms`}
+$('s4').oninput=c4;c4();
+
+/* Q5 */
+const h5=['Property','SRAM','DRAM','PROM','EPROM','EEPROM'],c5=['','ram','ram','rom','rom','rom'];
+const d5=[['Volatility','Volatile','Volatile (needs refresh)','Non-volatile','Non-volatile','Non-volatile'],['Speed','Fastest','Fast, slower than SRAM','Slow to write, read ok','Slow','Slow writes, ok reads'],['Cost','Highest per bit','Low per bit','Low','Moderate','Moderate to high'],['Read/Write','Read and write','Read and write','Written once by user','Erased by UV light, rewritten','Erased and rewritten electrically'],['Role in boot-up','Not used (empty)','Not used (empty), loaded by OS','Fixed firmware','Firmware that can be updated','BIOS or firmware updates'],['Role in execution','CPU cache','Main memory for programs and data','Rarely used','Rarely used','Settings storage, flash firmware']];
+function r5(f){$('t5').innerHTML='<tr>'+h5.map((h,i)=>`<th ${f!='all'&&c5[i]&&c5[i]!=f?'hidden':''}>${h}</th>`).join('')+'</tr>'+d5.map(r=>'<tr>'+r.map((c,i)=>`<td ${f!='all'&&c5[i]&&c5[i]!=f?'hidden':''}>${i?c:'<b>'+c+'</b>'}</td>`).join('')+'</tr>').join('')}
+r5('all');grp('#q5 .row button',b=>r5(b.dataset.f));
+
+/* Q6 */
+const cr=[['Capacity',4,[5,4,1]],['Cost per GB',5,[5,3,2]],['Durability',5,[4,3,3]],['Retrieval speed',2,[1,5,3]]],med=['Tape library','Disk array (RAID/NAS)','Optical discs'];
+$('w6').innerHTML=cr.map((c,i)=>`<label>${c[0]} importance: <b id="wv${i}">${c[1]}</b></label><input type="range" min="1" max="5" value="${c[1]}" id="w${i}">`).join('');
+function c6(){const w=cr.map((c,i)=>{$('wv'+i).textContent=$('w'+i).value;return+$('w'+i).value});
+const tot=med.map((m,j)=>cr.reduce((a,c,i)=>a+c[2][j]*w[i],0));const mx=Math.max(...tot);
+$('t6').innerHTML='<tr><th>Medium</th>'+cr.map(c=>`<th>${c[0]}</th>`).join('')+'<th>Weighted score</th></tr>'+med.map((m,j)=>`<tr><td><b>${m}</b></td>${cr.map(c=>`<td>${c[2][j]}</td>`).join('')}<td class="${tot[j]==mx?'win':''}">${tot[j]}</td></tr>`).join('');
+$('o6').innerHTML=`With your weights the best choice is <span class="win">${med[tot.indexOf(mx)]}</span>.`}
+cr.forEach((c,i)=>$('w'+i).oninput=c6);c6();
+
+/* Q7 */
+let w64=true;
+function perf(cl,co,ca,ra,w){return cl*(0.4+0.6*Math.min(1,ca/32))*(0.5+0.5*Math.min(1,ra/16))*(1+0.45*(co-1))*(w?1.15:1)}
+function c7(){const g=id=>+$(id).value,cl=g('s7a'),co=g('s7b'),ca=g('s7c'),ra=g('s7d');
+$('v7a').textContent=cl.toFixed(1);$('v7b').textContent=co;$('v7c').textContent=ca;$('v7d').textContent=ra;
+const p=perf(cl,co,ca,ra,w64),base=perf(3,4,8,8,true),max=perf(5,16,64,64,true);
+$('b7').style.width=Math.max(8,p/max*100)+'%';$('b7').textContent=`Relative performance: ${(p/base*100).toFixed(0)}% of baseline`;
+const lim=[['cache is small',ca/32],['RAM is small',ra/16]].sort((a,b)=>a[1]-b[1])[0];
+$('o7').textContent=lim[1]<1?`Bottleneck: ${lim[0]}, so extra clock speed is partly wasted.`:'Cache and RAM are sufficient, so the extra cores and clock now help fully.'}
+['s7a','s7b','s7c','s7d'].forEach(i=>$(i).oninput=c7);
+$('wl').onclick=()=>{w64=!w64;$('wl').textContent='Word length: '+(w64?'64':'32')+'-bit';$('wl').classList.toggle('on',w64);c7()};
+$('ck').onclick=()=>{$('s7a').value=5;c7()};c7();
+
+/* Q8 */
+const T=[['Core i3 class, 4 cores, 6 MB cache','8 GB DDR4','256 GB SSD',30000],['Core i5 / Ryzen 5 class, 6 cores, 12-20 MB cache','16 GB DDR4/DDR5','512 GB NVMe SSD',45000],['Core i7 / Ryzen 7 class, 8 cores, 24 MB cache','32 GB DDR5','1 TB NVMe SSD',65000]];
+function r8(i){const t=T[i],tot=t[3]*60+120000+40000;
+$('t8').innerHTML=`<tr><th>Item</th><th>Specification</th></tr><tr><td>CPU (each of 60 PCs)</td><td>${t[0]}, 64-bit</td></tr><tr><td>Main memory</td><td>${t[1]}</td></tr><tr><td>Primary storage</td><td>${t[2]} per PC</td></tr><tr><td>Mass storage (server)</td><td>NAS, 4 x 4 TB HDD in RAID 5 (about 12 TB usable) for student files</td></tr><tr><td>Backup</td><td>External HDD or LTO tape drive plus an off-site copy</td></tr>`;
+$('o8').innerHTML=`Estimated cost: 60 PCs at about Rs ${t[3].toLocaleString('en-IN')} + NAS Rs 1,20,000 + backup Rs 40,000 = <b>about Rs ${tot.toLocaleString('en-IN')}</b>`}
+r8(1);grp('#q8 .row button',b=>r8(+b.dataset.t));
+</script>
+</body>
+</html>
